@@ -1,0 +1,11 @@
+{
+  "name": "llm-cost-gateway-proxy",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node tests/run.js"
+  },
+  "dependencies": {
+    "ioredis": "^5.4.1",
+    "openai": "^4.52.0"
+  }
+}
